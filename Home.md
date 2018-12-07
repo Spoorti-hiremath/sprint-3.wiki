@@ -1,7 +1,6 @@
 #  Sprint 3
 Sprint 3 consists of finished working model of our project.
 Sprint 3 does not consists of any flow chart and circuit diagrams as they have been made in sprint 1 and sprint 2.
-###  Bill of materials (BOM)
 
 ###  3D modelling
 Here is the 3d model of our project
@@ -15,5 +14,5 @@ Here is the image of building the machine. It has rectangular wooden stand to ho
 Here is the image of finished model of our project.
 ![whatsapp image 2018-12-01 at 3 42 06 pm](https://user-images.githubusercontent.com/42493794/49584932-ed791400-f982-11e8-8e20-a04f3b8065f3.jpeg)
 
-Here is the video of working of our project.
+
 
