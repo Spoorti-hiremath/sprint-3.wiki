@@ -14,5 +14,10 @@ Here is the image of building the machine. It has rectangular wooden stand to ho
 Here is the image of finished model of our project.
 ![whatsapp image 2018-12-01 at 3 42 06 pm](https://user-images.githubusercontent.com/42493794/49584932-ed791400-f982-11e8-8e20-a04f3b8065f3.jpeg)
 
+here is the video of working of our project
+
+![ezgif com-video-to-gif 2 3](https://user-images.githubusercontent.com/42493794/49624433-687c1200-f9f7-11e8-9984-15dcb9fc8b4b.gif)
+
+
 
 
