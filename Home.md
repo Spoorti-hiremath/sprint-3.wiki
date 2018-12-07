@@ -7,8 +7,8 @@ Bill of materials
 |sl.no|part name|material with which part is made|Description|quantity|fabrication process|
 |-----|---------|--------------------------------|-----------|--------|-------------------|
 |1|Stand|wood|used for supporting the base |1|cutting|
-|2|uppar body|glass|snad is placed and for obtaining the designs|1|none|
-|3|sand|-|-|50-60 grms|none|
+|2|upper body|glass|sand is placed and for obtaining the designs|1|none|
+|3|sand|-|-|50-60 gms|none|
 
 ###  3D modelling
 Here is the 3d model of our project
